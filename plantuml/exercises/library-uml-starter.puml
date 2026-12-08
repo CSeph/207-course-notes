@@ -49,10 +49,6 @@ class Member {
 
 class Librarian {
   + addItem(catalogue : Catalogue, item : Item) : void
-  + wavieLateFee(member : Member) : void
-}
-class Librarian {
-  + addItem(catalogue : Catalogue, item : Item) : void
   + waiveLateFee(member : Member) : void
 }
 
